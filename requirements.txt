@@ -1,0 +1,12 @@
+streamlit
+firebase-admin
+pandas
+numpy
+matplotlib
+
+
+
+
+
+
+
